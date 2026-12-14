@@ -13,6 +13,7 @@ my corner of the internet. plain html, css and js. no framework, no build step.
 | `buttons/friends/` | everyone else's 88x31s |
 | `_tools/button.py` | redraws my button and the favicons |
 | `404.html` | for when the kestrel can't find something |
+| `_tools/og.py` | redraws `assets/img/og.png`, the card that shows when a link is shared (`pip3 install pillow fonttools brotli`, run from the repo root) |
 
 ## friends' buttons
 
